@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Traditions from "@/components/Traditions";
+import Jokes from "@/components/Jokes";
 import Recipes from "@/components/Recipes";
 import Footer from "@/components/Footer";
 import Snowfall from "@/components/Snowfall";
@@ -14,6 +15,7 @@ export default function Home() {
         <main className="flex-1">
           <Hero />
           <Traditions />
+          <Jokes />
           <Recipes />
         </main>
         <Footer />

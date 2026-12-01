@@ -1,6 +1,7 @@
 const LINKS = [
   { href: "#cuenta", label: "Cuenta regresiva" },
   { href: "#tradiciones", label: "Tradiciones" },
+  { href: "#chistes", label: "Chistes" },
   { href: "#recetas", label: "Recetas" },
 ];
 
