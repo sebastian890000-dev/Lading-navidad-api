@@ -1,0 +1,33 @@
+// Ruta de Papá Noel: sale del Polo Norte y viaja de este a oeste,
+// siguiendo la medianoche del 24 al 25 de diciembre.
+export type Parada = { ciudad: string; pais: string; lat: number; lng: number };
+
+export const RUTA_PAPA_NOEL: Parada[] = [
+  { ciudad: "Polo Norte", pais: "Taller de Papá Noel", lat: 89.9, lng: 0 },
+  { ciudad: "Auckland", pais: "Nueva Zelanda", lat: -36.85, lng: 174.76 },
+  { ciudad: "Sídney", pais: "Australia", lat: -33.87, lng: 151.21 },
+  { ciudad: "Tokio", pais: "Japón", lat: 35.68, lng: 139.69 },
+  { ciudad: "Seúl", pais: "Corea del Sur", lat: 37.57, lng: 126.98 },
+  { ciudad: "Pekín", pais: "China", lat: 39.9, lng: 116.4 },
+  { ciudad: "Manila", pais: "Filipinas", lat: 14.6, lng: 120.98 },
+  { ciudad: "Bangkok", pais: "Tailandia", lat: 13.76, lng: 100.5 },
+  { ciudad: "Nueva Delhi", pais: "India", lat: 28.61, lng: 77.21 },
+  { ciudad: "Dubái", pais: "Emiratos Árabes", lat: 25.2, lng: 55.27 },
+  { ciudad: "Moscú", pais: "Rusia", lat: 55.76, lng: 37.62 },
+  { ciudad: "El Cairo", pais: "Egipto", lat: 30.04, lng: 31.24 },
+  { ciudad: "Roma", pais: "Italia", lat: 41.9, lng: 12.5 },
+  { ciudad: "París", pais: "Francia", lat: 48.86, lng: 2.35 },
+  { ciudad: "Madrid", pais: "España", lat: 40.42, lng: -3.7 },
+  { ciudad: "Londres", pais: "Reino Unido", lat: 51.51, lng: -0.13 },
+  { ciudad: "Río de Janeiro", pais: "Brasil", lat: -22.91, lng: -43.17 },
+  { ciudad: "Buenos Aires", pais: "Argentina", lat: -34.6, lng: -58.38 },
+  { ciudad: "Santiago", pais: "Chile", lat: -33.45, lng: -70.67 },
+  { ciudad: "La Paz", pais: "Bolivia", lat: -16.5, lng: -68.15 },
+  { ciudad: "Lima", pais: "Perú", lat: -12.05, lng: -77.04 },
+  { ciudad: "Bogotá", pais: "Colombia", lat: 4.71, lng: -74.07 },
+  { ciudad: "Nueva York", pais: "Estados Unidos", lat: 40.71, lng: -74.01 },
+  { ciudad: "Ciudad de México", pais: "México", lat: 19.43, lng: -99.13 },
+  { ciudad: "Los Ángeles", pais: "Estados Unidos", lat: 34.05, lng: -118.24 },
+  { ciudad: "Honolulu", pais: "Hawái", lat: 21.31, lng: -157.86 },
+  { ciudad: "Polo Norte", pais: "¡De vuelta a casa!", lat: 89.9, lng: 0 },
+];
