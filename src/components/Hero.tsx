@@ -14,7 +14,15 @@ export default function Hero() {
         ¡Ya casi llega la <span className="text-berry">Navidad</span>!
       </h1>
       <Countdown />
-      <MusicPlayer />
+      <div className="flex flex-wrap items-center justify-center gap-3">
+        <MusicPlayer />
+        <a
+          href="#recetas"
+          className="rounded-full border border-white/20 px-6 py-3 font-semibold text-snow transition hover:border-gold hover:text-gold"
+        >
+          Ver recetas navideñas 🍪
+        </a>
+      </div>
     </section>
   );
 }

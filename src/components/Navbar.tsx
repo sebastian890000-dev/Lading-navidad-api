@@ -1,3 +1,9 @@
+const LINKS = [
+  { href: "#cuenta", label: "Cuenta regresiva" },
+  { href: "#tradiciones", label: "Tradiciones" },
+  { href: "#recetas", label: "Recetas" },
+];
+
 export default function Navbar() {
   return (
     <header className="sticky top-0 z-20 border-b border-white/10 bg-pine/80 backdrop-blur">
@@ -5,9 +11,15 @@ export default function Navbar() {
         <a href="#" className="font-display text-2xl font-bold text-snow">
           🎄 Feliz Navidad
         </a>
-        <a href="#cuenta" className="text-sm text-snow/80 transition hover:text-gold">
-          Cuenta regresiva
-        </a>
+        <ul className="hidden gap-6 text-sm text-snow/80 sm:flex">
+          {LINKS.map((l) => (
+            <li key={l.href}>
+              <a href={l.href} className="transition hover:text-gold">
+                {l.label}
+              </a>
+            </li>
+          ))}
+        </ul>
       </nav>
     </header>
   );
