@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-pine: #0f2a1d;
+  --color-pine-light: #1a4430;
+  --color-berry: #c8102e;
+  --color-gold: #f2c14e;
+  --color-snow: #fdf8ef;
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-christmas);
+}
+
+body {
+  background:
+    radial-gradient(ellipse at top, var(--color-pine-light), transparent 60%),
+    var(--color-pine);
+  color: var(--color-snow);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10px;
+  border-radius: 9999px;
+  background: white;
+  animation-name: snow-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snow-fall {
+  to {
+    transform: translate3d(30px, 105vh, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake {
+    animation: none;
+    display: none;
+  }
+}
